@@ -46,8 +46,7 @@ define('approvals:views/fields/approves', ['views/fields/base'], (BaseFieldView)
                             {{#unless @first}}<span class="text-muted small">›</span>{{/unless}}
                             {{#if ../showStageNumbers}}<span class="text-muted small" title="{{title}}">{{number}}:</span>{{/if}}
                             {{#each items}}
-                                <span class="label label-{{listStyle}}" title="{{tooltip}}"
-                                    style="font-weight: normal;">{{name}}</span>
+                                <span class="label label-{{listStyle}}" title="{{tooltip}}">{{name}}</span>
                             {{/each}}
                         {{/each}}
                         {{#if moreCount}}
@@ -69,7 +68,7 @@ define('approvals:views/fields/approves', ['views/fields/base'], (BaseFieldView)
                         {{#if ../isStages}}
                             <div class="approves-stage-header" style="margin-top: {{#if @first}}0{{else}}8px{{/if}};">
                                 <span class="text-muted small" style="font-weight: 600;">{{title}}</span>
-                                <span class="label label-{{stateStyle}}" style="font-weight: normal;">{{stateLabel}}</span>
+                                <span class="label label-{{stateStyle}}">{{stateLabel}}</span>
                             </div>
                         {{/if}}
                         {{#each items}}
